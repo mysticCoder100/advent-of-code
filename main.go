@@ -1,7 +1,15 @@
 package main
 
-import "github.com/mysiccoder100/advent-of-code/2026/day01"
+import (
+	"fmt"
+
+	"github.com/mysiccoder100/advent-of-code/2026/day02"
+)
+
+// import "github.com/mysiccoder100/advent-of-code/2026/day01"
 
 func main() {
-	day01.Gift()
+	if err := day02.Movment(); err != nil {
+		fmt.Println("error:", err)
+	}
 }

@@ -11,7 +11,7 @@ import (
 var numberIds []int
 
 func readData() error {
-	file, err := os.Open("day01/data.txt")
+	file, err := os.Open("2026/day01/data.txt")
 
 	if err != nil {
 		return errors.New(fmt.Sprintf("Unable to open file: %s\n", err))
