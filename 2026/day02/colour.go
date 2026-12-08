@@ -17,6 +17,19 @@ var positions = map[byte]int{
 	'v': 5,
 }
 
+var colours = []byte{
+	'r', 'o', 'y', 'g', 'b', 'v',
+}
+
+var movementSteps = map[byte]int{
+	'r': 6,
+	'v': 5,
+	'b': 4,
+	'g': 3,
+	'y': 2,
+	'o': 1,
+}
+
 func Movment() error {
 	file, err := os.Open("2026/day02/data.txt")
 
