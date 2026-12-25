@@ -7,5 +7,5 @@ import (
 // import "github.com/mysiccoder100/advent-of-code/2026/day01"
 
 func main() {
-	day03.GetCount()
+	day03.ReadTree()
 }

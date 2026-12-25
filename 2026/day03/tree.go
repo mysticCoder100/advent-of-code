@@ -61,10 +61,12 @@ func GetCount() {
 				if lookupId == colNumber || lookupId < colNumber {
 					continue
 				}
-				space := lookupId - colNumber
-				
-				_, heightOk := record[row+space][lookupId]
-				_, widthOk := record[row+space][colNumber]
+
+				dr := row - row
+				dc := lookupId - colNumber
+
+				_, heightOk := record[row+dc][lookupId+dr]
+				_, widthOk := record[row+dc][colNumber+dr]
 
 				if !heightOk || !widthOk {
 					continue
