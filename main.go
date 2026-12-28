@@ -1,11 +1,9 @@
 package main
 
 import (
-	"github.com/mysiccoder100/advent-of-code/2026/day03"
+	"github.com/mysiccoder100/advent-of-code/2026/day04"
 )
 
-// import "github.com/mysiccoder100/advent-of-code/2026/day01"
-
 func main() {
-	day03.ReadTree()
+	day04.Run(2)
 }
